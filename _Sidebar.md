@@ -1,1 +1,1 @@
-This page links to [[Home]] and [[Text Page]].
+This page links to [[Home]] and [[Test Page]].
