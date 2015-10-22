@@ -1,0 +1,1 @@
+This page links to [[Home]] and [[Text Page]].
