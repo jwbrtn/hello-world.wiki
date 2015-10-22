@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+Welcome to the Advent Hope Church Manual.
