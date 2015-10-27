@@ -14,4 +14,4 @@ The ministry of a church clerk involves the following:
 
 5. _**Church directory**_. It is the responsibility of the clerk to have a church directory produced as needed, with the goal of facilitating friendship in the congregation.. This may be printed, photocopied, or produced for the church by one of the companies that makes photo directories. It should include non-member spouses and unbaptized children from church-related households, as well as regular attendees not yet baptized. Include a statement that “this directory is not an official membership list.” 
 
-6. Coordinate with GNYC to understand the eadventist website. 
+6. _**Coordinate**_ with GNYC to understand the eadventist website. 
