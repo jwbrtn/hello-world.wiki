@@ -1,7 +1,7 @@
 # Introduction
 The clerk, like every other church officer, is a servant of God with a specific ministry and set of skills.  When a local church serves the world it is an expression of God's love for the world; it serves the Lord in praise, serves one another in love, and serves the world in humility. “For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them” (Eph. 2:10).
 
-# Duties of the Church Clerk
+## Duties of the Church Clerk
 The ministry of a church clerk involves the following:
 
 1. _**Secretary church board and business meetings**_. Although a church secretary sometimes is delegated this responsibility, it is the duty of the clerk to see that this task is performed and properly entered in the church records. The official copy of the minutes should include complete copies of all reports, documents and financial statements. It is a public record which any church member or denominational representative can reference.
