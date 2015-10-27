@@ -4,7 +4,7 @@ For most of the service, a member or visitor is only an observer, part of the au
 As a Sabbath School class leader, you have a responsibility to share your personal experience and knowledge, to show what you've been through and how you've seen God active in your life. “Those who teach in Sabbath School must have their hearts warmed and invigorated by the truth of God, being not hearers only, but also doers of the Word. They should be nourished in Christ as the branches are nourished in the vine” (Ellen G. White, ''Counsels on Sabbath School Work'', page 94). You can’t share with others what you haven't experienced yourself.
 
 
-# Duties of the Adult Sabbath School Teacher
+## Duties of the Adult Sabbath School Teacher
 The duties of an adult Sabbath School teacher or class leader are:
 
 _**Preparation**_. Opening God’s Word to teach others and facilitate discussion requires more than a brief perusal on Friday night. A good habit to establish is to spend a concentrated hour on Sabbath afternoon becoming familiar with the main points of the next lesson. Then, spend some time during the week digging deeper and preparing your material.
