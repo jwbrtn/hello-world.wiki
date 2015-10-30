@@ -6,9 +6,7 @@ These are the responsibilities of the Health Ministries Leader:
 
 1. _**Health promotion**_. This responsibility should be carried out at every opportunity; however, using a Spring and Fall series (currently life in Carnegie Hill) creates an opportunity to increase the level of awareness and practice of health principles in our community. Ministry is most effective when there is adequate personnel and financial resources. Request a budget from the church board early in their fiscal year. The Leader should try to get  the support of the pastor and church leaders for upcoming projects, and create an awareness of our health and temperance events using the newsletter, bulletin, or other social medium. 
 
-2. _**Continuing health education**_. There is a question asked in the New Testament, “How
-can they learn without a teacher?” This is especially true regarding the health education
-of new church members. The Health Ministries Leader could:
+2. _**Continuing health education**_. There is a question asked in the New Testament, “How can they learn without a teacher?” This is especially true regarding the health education of new church members. The Health Ministries Leader could:
   1. Get a subscription to Vibrant Life Magazine
   1. Invite those interested in health to sign up for upcoming health events as featured in our newsletter.
   1. Loan or give them one of the Ellen G. White health classics, especially Ministry of Healing.
