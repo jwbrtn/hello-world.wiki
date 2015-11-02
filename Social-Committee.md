@@ -1,0 +1,15 @@
+# Introduction
+God supplies each person in the church with the resources for ministry—scripture, spiritual power, God’s character, and spiritual gifts. The members of the social committee are equipped for their ministry by the gifts received from the Holy Spirit.
+
+## Duties of the Social Committee
+The responsibilities of the social committee are as follows:
+
+1. _**Planning**_. It is important to plan well ahead. In today’s world many church members have busy, packed schedules and if they do not have advance knowledge of an event for several weeks, they will not be able to attend. It takes time and careful preparation to produce an excellent activity that makes people feel good about their church family and really enjoy themselves.
+ 
+2. _**Hosts and hostesses**_. Do not forget that the most important element in any church social is the people. Committee members should be assigned to serve as hosts and hostesses for each event, and those with this assignment should be freed of details like preparing food, setting up tables and chairs, etc., so they can concentrate on greeting each person as he or she arrives, introducing those who do not know one another very well, watching the flow of conversation so that no one is left out, and generally supervising the relational elements of the activity. These little communication tasks are sometimes ignored and as a result new people in the group feel uncomfortable and unwelcome.
+ 
+3. _**Details and arrangements**_. Each event requires a lot of errands, purchases of supplies, setup of furniture and equipment, creation of decorations and handouts, and many other preparations. The members of the social committee are all expected to share in these tasks, and it will destroy the value of the event if some one on the committee has to carry an undue share of the burden. It is essential that the coordinator assigned to each event make up a detailed check-list well in advance and assign each item to someone on the committee, checking on their progress regularly.
+ 
+4. _**Recruiting and managing volunteers**_. The crew that does the work at any church social is made up of volunteers, not paid employees. It has to be recruited and supervised with the utmost care. Successful social committee chairpersons are those who learn how to see that volunteers “get paid” not with money, but with friendship, a sense of usefulness, opportunities for creativity, and the joy of seeing church members come closer together and enjoy times of real fellowship.
+ 
+5. _**Creativity**_. The congregation has a right to expect the social committee will plan and produce events that have a touch of beauty, quality and creativity. Remember that our God is the creator of all that is spectacular and winsome in the world around us and that He wants us to share with Him the joy of the exquisite. It takes a little extra thinking and effort to come up with these special touches, but it is worth it because it tells those who participate that your congregation cares.
