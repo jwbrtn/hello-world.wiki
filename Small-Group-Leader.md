@@ -14,19 +14,8 @@ Below are some of the responsibilities of a small group leader:
 
 EDIT----------------------
 
-3. _**Caring for individuals**_. Outside the group meetings the leader stays in touch with group
-members by phone. You are the lay pastor of the people in your group. Watch for those
-who seem to be hurting or have questions during the meetings. A prime time to offer
-care and support is during the informal conversation immediately following group
-meetings. Try to plan your time so you can stay by, but don’t let troubled people
-consume your time and energy. Be free to say, “You seem to be hurting a lot. How can
-I assist you in getting help?”
+3. _**Caring for individuals**_. Outside the group meetings, the leader stays in touch with group members by phone. They whould watch for those who seem to be hurting or have questions during the meetings. A prime time to offer care and support is during the informal conversation immediately following group meetings. The leader should try to plan time to stay afterwards, but not let troubled people consume their time and energy. It’s okay to say, “You seem to be hurting a lot. How can I assist you in getting help?”
 
-4. _**Outreach**_. A healthy group always “keeps an empty chair” for new people. One of the
-tasks of the leader is to find likely group members, invite them to try the meetings, and
-help the group to make them feel comfortable and safe. You should watch for visitors
-on Sabbaths, newcomers in the community, individuals going through lonely times in
-their lives and especially friends and acquaintances who seem to be just opening
-up to spiritual things. The respective group leader will also encourage members to participate in an outreach project of their own. Something not already supported by the church.
+4. _**Outreach**_. A healthy group always “keeps an empty chair” for new people. One of the tasks of the leader is to find likely group members, invite them to try the meetings, and help the group to make them feel comfortable and safe. The leader should watch for visitors on Sabbath, newcomers in the community, individuals going through lonely times in their lives, and especially friends and acquaintances who seem to be just opening up to spiritual things. The respective group leader will also encourage members to participate in an outreach project of their own, something not already supported by the church.
 
 5. _**Reboot**_. Groups should consider having a periodic reboot every quarter. At the end of the quarter, the group leader and members should review their accomplishments and identify areas that need improvement. At this point, it should be determined whether the group will begin a different theme, goals, etc, or, if the group will end.  The small group coordinator will need to follow up with each respective leader on the progress of each group. 
