@@ -42,6 +42,9 @@ As they enter their service, the board member should know that church assumes:
 
 12. _**Support of the Majority Vote**_. Quoting again from Dr. Firth: “But once a committee has given its group judgment to a problem and decided on a solution by a democratic majority vote, the dissenting individuals no longer have the right of dissent.” Dr. Firth is quite firm, and some even say he is being too hard. Consider the problem should a board member tell others: “I’m sorry the board decided the way they did. I certainly don’t agree and didn’t vote that way.” Immediately they have set themselves up against the board. Loyalty involves support even though it may not have been our first choice for the board to vote the way it did. Votes should remain confidential.  
 
+## Duties of a Church Board Member:
+What follows are some of the responsibilities of a Church Board Member:
+
 ### Attendance
 Attendance is very important at all board meetings. At times there will be valid reasons why someone cannot attend. If that is the case, they should notify the secretary or board chairman. We hope everyone will realize the importance of attendance and try their very best to be present at each meeting. If anyone is absent without notification for three consecutive meetings the board may vote to replace them.
 
@@ -57,9 +60,6 @@ A part of the work of the Church Board involves money. At each meeting we usuall
 ### Conflict of Interest
 Even though most board members are not employees of the Seventh-day Adventist Church, every board member must avoid any conflict of interest that would result in personal favor or gain. An example of a conflict of interest would be if someone were to encourage and vote for the church to purchase a product or service from which they would profit, or voting for the church to discard or sell something below market value, that they might acquire and use to their advantage. Though our local church board members may not sign a conflict of interest statement, they are encouraged to read the North American Division Policy Statement on conflict of interest.
 
-## Policies
-Advent Hope operates in harmony with the policies of the latest edition of the Seventh-day Adventist Church Manual. Every church board member should have access to the manual and be familiar with its policies. Many of the recommendations of the Church Manual leave considerable room for local church application and interpretation, and occasionally the church board may vote to depart from a recommendation of the manual on minor matters. But when there is no clear consensus among board members that a variance is within the spirit of the manual, the Church Manual’s recommendations will be followed. Advent Hope is a part of the local conference of Seventh-day Adventists, and as such, operates in harmony with the policies of the conference. Our real property, the church building and all church equipment and furnishings, are held in the name of the local Association of Seventh-day Adventists. The conference and the Association are, in turn, governed by the local conference constituency, of which the members Advent Hope are members.
-
 ### Program Evaluation
 A major function of the Church Board is to evaluate the programs of the church. Programs that are proving ineffective will be reviewed by the board, and solutions will be sought. Those that continue to be ineffective will be discarded, while those proving effective will be encouraged and expanded. It is also the responsibility of the Church Board to see areas of need and suggest and implement programs that will meet those needs.
 
@@ -69,3 +69,6 @@ the Advent Hope Church Board and to act on behalf of all the members. Given
 such an important assignment, their dedication to the church and this position is extremely
 important. As each member votes on issues that affect Advent Hope, its personnel, and all of its outreach,
 they should do so knowing that the Holy Spirit is ready to guide them.
+
+### Policies
+Advent Hope operates in harmony with the policies of the latest edition of the Seventh-day Adventist Church Manual. Every church board member should have access to the manual and be familiar with its policies. Many of the recommendations of the Church Manual leave considerable room for local church application and interpretation, and occasionally the church board may vote to depart from a recommendation of the manual on minor matters. But when there is no clear consensus among board members that a variance is within the spirit of the manual, the Church Manual’s recommendations will be followed. Advent Hope is a part of the local conference of Seventh-day Adventists, and as such, operates in harmony with the policies of the conference. Our real property, the church building and all church equipment and furnishings, are held in the name of the local Association of Seventh-day Adventists. The conference and the Association are, in turn, governed by the local conference constituency, of which the members Advent Hope are members.
