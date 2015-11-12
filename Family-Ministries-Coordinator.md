@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 A healthy family is probably the best illustration of what God is like; it manifests characteristics of humility, patience, hope, and loving acceptance. The strength of the church is based in the spiritual life of its members and families, and when the church ministers to their needs as Christ did, they are restored to wholeness.
 
-## Duties of the Family Ministries Coordinator
+# Duties of the Family Ministries Coordinator
 The major functions and tasks of the family ministries coordinator are the following:
 
 1. _**Needs assessment**_. Work with the pastor to survey the needs of the church: couples, single persons, single parents, children, teens, college students, mature adults, etc., finding which topics are of interest to them. Needs assessment tools such as survey questionnaires and analysis worksheets are available from your local conference office. Your conference [[family ministries director]] may be able to assist you.
