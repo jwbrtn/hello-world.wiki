@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Christian women are called to live their lives in terms of the great potential for the development and use of their abilities. Biblical women were powerfully influential as entrepreneurs, judges, homemakers, and Bible teachers. The increasingly complex needs of women within North American society and the church make women’s ministries a key priority. Women today are commissioned to use the talents and opportunities God has given them to fulfill His eternal plan. 
 
-## An Influential Force
+# An Influential Force
 The women’s ministries leader is elected by the church and it is advantageous if she is a member of the church board. Qualifications include a sensitive, caring nature, and a clear spiritual understanding of God’s design for women. She assists the church in meeting the spiritual, emotional, and intellectual needs of women in their various stages of life and cultural background. She seeks to provide a spiritual climate for growth, encourages productivity and rewards efforts and initiatives.
 
 Women are an influential force in the church. They cradle the future and shape the present with their attitudes and actions toward themselves, family, friends, fellow church members and neighbors. When women are ministered to, the church, their family, and the community are ministered to as well.
