@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 The church was created for service. In His earthly ministry Christ worked out a pattern for His followers to copy. He “went about doing good and healing all that were oppressed” (Acts 10:38).  When a church serves the community, it is an expression of the love of God. By serving the world’s needs we are used by the Holy Spirit as an agent of salvation.
 
 
-## Duties of the Community Services Director
+# Duties of the Community Services Director
 The major functions and tasks of the local church community service director are the following:
 
 1. _**Discovering the needs of the community**_. A needs assessment of our area should be completed every two or three years by visual inspection and by talking with social service organizations that are already providing services. 
