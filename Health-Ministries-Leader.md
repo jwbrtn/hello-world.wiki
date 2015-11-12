@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Health ministries are an integral part of the mission of the Adventist Church. The most important objective of health ministry is to help men and women reach their full potential, mentally, spiritually and physically. The more active a church is in public health education, the more effective will be its public evangelism, since the message of health appeals to a broad spectrum.
 
-## Duties of the Health Ministries Leader
+# Duties of the Health Ministries Leader
 These are the responsibilities of the Health Ministries Leader:
 
 1. _**Health promotion**_. This responsibility should be carried out at every opportunity; however, using a Spring and Fall series (currently life in Carnegie Hill) creates an opportunity to increase the level of awareness and practice of health principles in our community. Ministry is most effective when there is adequate personnel and financial resources. Request a budget from the church board early in their fiscal year. The Leader should try to get  the support of the pastor and church leaders for upcoming projects, and create an awareness of our health and temperance events using the newsletter, bulletin, or other social medium. 
