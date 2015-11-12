@@ -54,7 +54,7 @@
 12. Schedule any needed appointments with venders (conEdison meter reading-posted on last bill-usually the 29th of each month, electrician to fix outdoor lights when needed, western pest services-once a month, etc.).
 13. Any concerns or questions direct to Derek Lynton.
 
-------EDIT----------
+---------------------------EDIT---------------------------------
 
 ## Monthly:
 1. Alan Murchie (Pianist). On the 1st Monday or Tuesday of each month, write a check for Alan Murchie. He gets paid $200 for one service/ add’l $125 for the second/ $75 for rehearsals.   Nick Zork will send an email with dates to pay. 
