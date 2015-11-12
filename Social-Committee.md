@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 God supplies each person in the church with the resources for ministry—scripture, spiritual power, God’s character, and spiritual gifts. The members of the social committee are equipped for their ministry by the gifts received from the Holy Spirit.
 
-## Duties of the Social Committee
+# Duties of the Social Committee
 The responsibilities of the social committee are as follows:
 
 1. _**Planning**_. It is important to plan well ahead. In today’s world many church members have busy, packed schedules and if they do not have advance knowledge of an event for several weeks, they will not be able to attend. It takes time and careful preparation to produce an excellent activity that makes people feel good about their church family and really enjoy themselves.
