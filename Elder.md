@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 An elder, like any other church officer, is a ministering servant of God. Every Christian believer is called to ministry, gifted by the Holy Spirit, and ordained for ministry (Eph. 4:11-12). God asks the church to be a community of people sharing a common purpose and fellowship, continually growing in faith and in the knowledge of the Son of God.
 
-## Duties of the Elder
+# Duties of the Elder
 The ministry of an elder can best be described in the following ways:
 
 1. _**Visitation**_. Nurture develops on a horizontal level in the church, with members offering encouragement and spiritual counsel to one another. Even the pastor is nurtured through the membership of the church, and an elder can be a vital element in this. The elder can actively visit members in their homes, encourage others to do so, and assist in the training of prospective members.
