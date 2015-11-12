@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Any member on the Advent Hope Church Board accepts an important responsibility. This board has been charged by the members of Advent Hope with the operation of the church. With such an important responsibility, persons selected must individually portray in their personal and corporate life qualities of spirituality, fairness and good judgment.
 
-## Assumptions
+# Assumptions
 As they enter their service, the board member should know that church assumes:
 1. That they accept this responsibility willingly. Only willing members can effectively perform the services that will be necessary.
 
@@ -17,7 +17,7 @@ As they enter their service, the board member should know that church assumes:
 
 7. That they will always remember the church’s mission in making decisions.
 
-## Suggestions for Effectiveness
+# Suggestions for Effectiveness
 1. **_Commitment_**. A deep, genuine commitment to the Lord Jesus is the most important part of the work on this board. Our minds are to be the link through which God communicates His will to this church, and members should spend time in earnest prayer before coming to each board meeting.
 
 2. _**Participation**_. In his book, Guidelines for Committee and Board Members, Dr. Robert Firth states: “No doubt there are places where silence is golden, but not on a committee” (page 48). Still, “There are those who talk a great deal at committee meetings and say virtually nothing. They might call such talking participation, but few others would. Participation assumes the making of a worthwhile contribution to the discussion.” No member should be afraid to speak their conviction or disagree with others. This includes disagreeing with anyone, including the pastor. Everyone on the church board is equal. Some have a wider range of knowledge, but that should not stop anyone from expressing their own convictions. No one should be afraid to reveal they don't understand something: this is nothing to be ashamed of. Nor should they hold back an idea or motion because they are afraid it will be voted down. Some motions will be won and some lost. That’s democracy.
@@ -42,7 +42,7 @@ As they enter their service, the board member should know that church assumes:
 
 12. _**Support of the Majority Vote**_. Quoting again from Dr. Firth: “But once a committee has given its group judgment to a problem and decided on a solution by a democratic majority vote, the dissenting individuals no longer have the right of dissent.” Dr. Firth is quite firm, and some even say he is being too hard. Consider the problem should a board member tell others: “I’m sorry the board decided the way they did. I certainly don’t agree and didn’t vote that way.” Immediately they have set themselves up against the board. Loyalty involves support even though it may not have been our first choice for the board to vote the way it did. Votes should remain confidential.  
 
-## Duties of a Church Board Member:
+# Duties of a Church Board Member:
 What follows are some of the responsibilities of a Church Board Member:
 
 ### Attendance
