@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 The most valuable earthly possession a person can have is a warm, supportive friendship. A growing, healthy church nurtures healthy relationships and these friendships are developed through the ministry of hospitality. You don't need to be a gourmet cook, have a spotless home, or be a charming, witty conversationalist to help on the Hospitality Team. Simplicity and service characterize the type of hospitality found in the scriptures.
 
-## Duties of the Hospitality Team
+# Duties of the Hospitality Team
 The responsibilities of a member of the hospitality team will include the following:
 
 1. _**Study and preparation**_. The development of a deeper understanding of Christian hospitality and the supporting skills requires study in a small support group. The hospitality team should meet once a month or once a quarter. It is important to spend time in caring for one another and in spiritual nurture through Bible study and prayer in order to be able to really love and care for others.
