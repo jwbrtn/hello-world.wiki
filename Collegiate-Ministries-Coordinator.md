@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Young people aren't the "future of the church," they're the church of the present. When Timothy was just a Collegiate in the church, Paul wrote him the following counsel: “Don’t let anyone think less of you because you are young. Be an example to all believers” . . . (I Tim. 4:12). The Collegiate leader is called by God to a vital ministry within the congregation and the community. God supplies each person in the church with the resources for ministry—scripture, spiritual power, God’s character, and spiritual gifts.
 
-## Duties of the Collegiate Coordinator
+# Duties of the Collegiate Coordinator
 The responsibilities of the Collegiate coordinator are as follows:
 
 1. _**Collegiate ministries committee**_. The Collegiate Ministries Coordinator will need to meet with those ministries who nurture college students in other ministries of the church. The agenda of this meeting will include the scheduling of all fund raisers and trips for the year and a discussion of the Bible learning curriculum planned for each. This group can help reduce overlap, look for gaps in programs, and coordinate efforts. The coordinator can, as chairperson, encourage a cooperative spirit in which all of the leaders of the various programs work together.
