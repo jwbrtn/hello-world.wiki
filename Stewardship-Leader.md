@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Often thought of as involving only the raising of money, the true ministry of stewardship is helping believers become disciples of Christ in the use of all the resources God has provided. This includes the management of one’s body, material possessions, abilities and time. Jesus told the gathering in His Sermon on the Mount that, “where your treasure is, there will your heart be also” (Matt. 6:21).
 
-## Duties of the Local Church Stewardship Leader
+# Duties of the Local Church Stewardship Leader
 The responsibilities of the stewardship leader, whether the finance committee chairperson or stewardship secretary, are as follows:
 
 1. _**Education**_. The most important part of the stewardship leader’s responsibilities is the systematic sharing of stewardship principles with church members. This involves the planning and implementation of a stewardship education program, assisting the pastor, planning and/or conducting stewardship classes, tithe and offering education during worship, and teaching stewardship concepts during Sabbath School, in new member classes, midweek meetings and on other occasions.
