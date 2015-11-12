@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 While in many instances the work of the deacon and deaconess overlap, distinctions will be described. Though deacons have traditionally been men and deaconesses have been women, in some Adventist churches today both men and women serve in both roles. We derive both English titles from the same New Testament Greek word.
 
-## Duties of the Deacon and Deaconess
+# Duties of the Deacon and Deaconess
 The ministry to which a person is called when he or she becomes a deacon or deaconess includes the following duties:
 
 1. **_Greeting and ushering_**. The deacon and deaconess will serve as ushers for the services held in the church. They will also help the pastor and other event leaders maintain the smooth operation of church meetings.
