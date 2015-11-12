@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 Fundamentally, the church is a fabric of relationships. Jesus gives a clear command to love each other (John 13:34, 35), with His love for us being the standard. Since building relationships is a primary function of the church, it must provide settings and structures that give opportunities for this to happen. Experience has demonstrated that the small group is one of the best vehicles for the church to become what God intends it to be--a people sharing Christ, meeting each other’s needs and reaching out in love to the world.
 
-## Duties of the Small Group Leader
+# Duties of the Small Group Leader
 Below are some of the responsibilities of a small group leader:
 
 1. _**Preparations**_.  At the beginning of each quarter, the group leaders should set goals and objectives for their respective groups. The group leaders will then share this information with the [[Small Group Coordinator]].  Before the meeting the leader should pray specifically for the people who are coming, as well as for his or herself as a person and a leader. Specific preparations must be made prior to each meeting:
