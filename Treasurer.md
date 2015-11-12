@@ -1,7 +1,7 @@
-#Introduction
+## Introduction
 Finances are an integral part of the ministry of the church, and are handled by a member of the congregation who possesses business skills. The church treasurer works behind the scenes, benefitting the whole congregation through the work they do as they exercise their spiritual gifts. 
 
-## Duties of the Church Treasurer
+# Duties of the Church Treasurer
 The responsibilities of the church treasurer are as follows:
 
 1. _**Tithes and offerings**_. The treasurer receives the tithes and offerings which come in on Sabbath morning or to the church office during the week. It is a generally accepted safeguard to have two or more vetted treasury volunteers count the loose offerings as soon as possible after they have been received before the money is turned over to the treasurer. The church monies are kept in a safe in the church office before being deposited in the bank.
