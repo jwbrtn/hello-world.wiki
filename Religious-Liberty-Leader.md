@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 To worship God according to one's conscience is not a freedom universally enjoyed. God chose to create humanity with the power of choice, and we believe that everyone should be free to worship in the way they choose  The free exercise of religion is like a fragile flower that should be actively protected.  
 
-## Duties of the Religious Liberty Leader
+# Duties of the Religious Liberty Leader
 The responsibilities of the religious liberty leader are described below:
 
 1. _**Subscribe to Liberty magazine**_. This is one resource for staying up to date on religious liberty issues.
