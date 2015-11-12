@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 When a person steps into a church for the first time, they evaluate the atmosphere and come to some conclusions during the first few minutes. First impressions are often lasting impressions, for better or worse. The ministry of connecting people together is perhaps one of the most crucial in the church because it is one of the most visible. Connect Team Leaders ensure that people see and experience God's unconditional love through them. 
 
-## Duties of the Connect Team Leader
+# Duties of the Connect Team Leader
 The responsibilities of a CTL are as follows:
 
 1. _**Seek out newcomers**_. The Leaders should themselves to guests, extend a welcome, ask for the visitors’ names, and invite them to the Connect Gathering after the service.
