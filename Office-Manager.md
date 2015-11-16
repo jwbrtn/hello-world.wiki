@@ -39,7 +39,7 @@
 4. Organize and clean office before Sabbath. Keep in mind Christ Church utilizes our building during Sundays.
 5. Make sure there are no Advent Hope goods in Christ Church’s refrigerator.
 
-## Weekly: (Check for overlap with above 000)
+## Weekly:
 1. Go through mail.
 2. Pay bills: Enter checks, print checks, get checks signed, mail out bills.
 3. Deposit tithes/offerings.
@@ -54,20 +54,38 @@
 12. Schedule any needed appointments with venders (conEdison meter reading-posted on last bill-usually the 29th of each month, electrician to fix outdoor lights when needed, western pest services-once a month, etc.).
 13. Any concerns or questions direct to Derek Lynton.
 
----------------------------EDIT---------------------------------
-
 ## Monthly:
-1. Alan Murchie (Pianist). On the 1st Monday or Tuesday of each month, write a check for Alan Murchie. He gets paid $200 for one service/ add’l $125 for the second/ $75 for rehearsals.   Nick Zork will send an email with dates to pay. 
 2. Email the monthly flower bill from Doros Annex to Linda, Accounts Payable at Christ Church. Her email: ltorres522@aol.com
 3. Enter debit card transactions
-4. Make sure monthly vendors are coming (Western Pest – 2x/month; ConEdison – last week of the month).
+4. Make sure monthly vendors are coming (Western Pest – 2x/month; ConEdison – last week of the month – if they miss, call in meter reading).
 5. Update calendar after board meeting
 6. Christ Church rent check, put in the file cabinet for deposit.
 7. Meter count: email to World Trade
 
-Janitor:  First of the month send a check for $467.35 to Greater New York Conference for Orlando Rodriguez for Maintenance/Janitor salary.
- Pianist: On the 25th of each month write a check for Alan Murchie.  He gets paid $250 each weekend he plays.  Any questions for him: music@trinitysouthport.org.  His check is mailed to him.
-Email the monthly flower bill from 212 Bouquet to Chelsea at:  Chelsea@christchurchnyc.com.  She is the secretary for Christ Church.  They pay for 40% of the flowers.  I scan the bill into the copier and email it to her.
-Make sure monthly venders are coming (Western Pest, conEdison-if they miss, call in meter reading).
-Stock up on paper and supplies.  (Request tithe envelopes from Greater New York Conference, order office supplies through staples, order kitchen and cleaning supplies through Knight Marketing, etc.).
+7. Janitor:  First of the month send a check for $467.35 to Greater New York Conference for Orlando Rodriguez for Maintenance/Janitor salary.
+8. Email the monthly flower bill from 212 Bouquet to Chelsea at:  Chelsea@christchurchnyc.com.  She is the secretary for Christ Church.  They pay for 40% of the flowers.  I scan the bill into the copier and email it to her.
+. Stock up on paper and supplies.  (Request tithe envelopes from Greater New York Conference through Sandy, order office supplies through staples, order kitchen and cleaning supplies through Knight Marketing, etc.).
 
+## Yearly:
+1. Clean up filing system.  
+
+## When Asked or As Needed:
+1. Make key cards.
+2. Order kitchen and janitorial supplies.
+3. Work through venders to accomplish maintenance needs.
+4. Order Ink cartridges for copier and postage machine.
+
+## Others:
+1. Contact custodian’s husband for outdoor/indoor lights when needed.
+2. Walk bigger packages to the post office. I do this occasionally for Children’s Ministry.
+3. Order flowers when needed (gifts, sympathy, well wishes, etc) – only Elders can approve this
+4. Book travel arrangements for Guest Speakers
+5. Get keys copied upon request. (Reliable Locksmith on 3rd Avenue/89th Street)
+6. Manhattan Fire Safety: 2x a year, last inspection: 8/24/10. We have 9 fire extinguishers: 4 in the sanctuary, 4 in the fellowship hall/kitchen and 1 in the balcony.
+7. Check custodian’s work from time to time.
+8. Christ Church: any questions or concerns, you may hear from and contact Chelsea (646) 361-3849, email: Chelsea@christchurchnyc.com
+9. Access key cards and any computer issues: send request to Dwight Francis (dfrancis@gmail.com)
+10. Accounting questions: Andrea Francis (andreaj7@gmail.com)
+11. Building issues (rental): Derek Lynton; (maintenance): Elroy Pierre
+12. Any other Ministries, see list on tack board next to your computer
+13. Piano tuning: Klavierhaus (2x a year or when needed/requestedO
