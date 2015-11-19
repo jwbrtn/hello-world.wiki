@@ -2,7 +2,8 @@
 Any member on the Advent Hope Church Board accepts an important responsibility. This board has been charged by the members of Advent Hope with the operation of the church. With such an important responsibility, persons selected must individually portray in their personal and corporate life qualities of spirituality, fairness and good judgment.
 
 # Assumptions
-As they enter their service, the board member should know that church assumes:
+As they enter their service, the board member should know that the church assumes:
+
 1. That they accept this responsibility willingly. Only willing members can effectively perform the services that will be necessary.
 
 2. That they are a loyal and faithful member of Advent Hope.
