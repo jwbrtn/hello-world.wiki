@@ -1,5 +1,5 @@
 ## Introduction
-For more than 100 years the Seventh-day Adventist Church has sponsored social work, disaster relief and public health services in North America and around the world. Christ identified with the poor and oppressed, and a community services volunteer continues his work.
+For more than 100 years the Seventh-day Adventist Church has sponsored social work, disaster relief, and public health services in North America and around the world. Jesus identified with the poor and oppressed, and a community services volunteer continues this work.
 
 # Duties of a Community Services Volunteer
 The work of a community services volunteer might include any of the
@@ -11,7 +11,7 @@ following activities:
 * Jackson Family Shelter
 * Enrichment programs 
 * Resume writing workshop
-* Street Fairs (coordination with [[Health Ministries]])
+* Street Fairs (coordination with [[Health Ministries|Health Ministries Leader]])
 * Meals on Heels
 * Adventist Peace Fellowship 
 * Visiting the Sick and Aged
