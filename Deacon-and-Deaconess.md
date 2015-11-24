@@ -79,4 +79,4 @@ Below is a detailed outline of a deacon or deaconess's responsibilities during t
   * Remove chairs.
   * Remove tables and table cloths from sanctuary.
   * Clean Communion trays.
-  * Place remaining bread and juice in a zip lock bag.
+  * Place remaining bread and juice in a ziplock bag.
