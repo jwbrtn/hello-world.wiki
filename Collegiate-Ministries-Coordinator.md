@@ -4,7 +4,7 @@ Young people aren't the "future of the church," they're the church of the presen
 # Duties of the Collegiate Coordinator
 The responsibilities of the Collegiate coordinator are as follows:
 
-1. _**Collegiate ministries committee**_. The Collegiate Ministries Coordinator will need to meet with those ministries who nurture college students in the church. The agenda of this meeting will include the scheduling of all fund raisers and trips for the year and a discussion of the Bible learning curriculum planned for each. This group can help reduce overlap, look for gaps in programs, and coordinate efforts. The coordinator can, as chairperson, encourage a cooperative spirit in which all of the leaders of the various programs work together.
+1. _**Collegiate ministries committee**_. The Collegiate Ministries Coordinator will need to meet with those ministries who nurture college students in the church. The agenda of this meeting will include the scheduling of all fundraisers and trips for the year and a discussion of the Bible learning curriculum planned for each. This group can help reduce overlap, look for gaps in programs, and coordinate efforts. The coordinator can, as chairperson, encourage a cooperative spirit in which all of the leaders of the various programs work together.
 
 2. _**Planning and ideas**_. In consultation with individual leaders, teachers, and representatives of college students, the coordinator has a wonderful opportunity to spark new ideas. It is their responsibility to work with the program leaders to draw together an overall plan and budget for a comprehensive program of Collegiate ministries for the congregation.
 
