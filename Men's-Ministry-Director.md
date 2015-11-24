@@ -20,4 +20,4 @@ The Men's Ministries Director should:
 
 8. Mentor someone else in this ministry.
 
-9. Report to the [[family ministry committee|Family Ministries Coordinator]] and/or [[church board|Church Board Member]].
+9. Report to the family ministry committee and/or church board.
