@@ -1,5 +1,5 @@
 ## Introduction
-The most valuable earthly possession a person can have is a warm, supportive friendship. A growing, healthy church nurtures healthy relationships and these friendships are developed through the ministry of hospitality. You don't need to be a gourmet cook, have a spotless home, or be a charming, witty conversationalist to help on the Hospitality Team. Simplicity and service characterize the type of hospitality found in the scriptures.
+A growing, healthy church nurtures healthy relationships and these friendships, are developed through the ministry of hospitality. You don't need to be a gourmet cook, have a spotless home, or be a charming, witty conversationalist to help on the Hospitality Team. Simplicity and service characterize the type of hospitality found in the scriptures.
 
 # Duties of the Hospitality Team
 The responsibilities of a member of the hospitality team will include the following:
