@@ -51,7 +51,7 @@
 9. Bulletin information is collected.  Interest cards are printed and cut along with announcements.  Bulletin is printed/folded/stuffed. (Jen sends announcements, elder in charge sends information regarding participants, and Alex is in charge of music).
 10. Make sure announcement board by lady’s restroom is updated and clean.
 11. Make sure posters in kiosk are updated.
-12. Schedule any needed appointments with venders (conEdison meter reading-posted on last bill-usually the 29th of each month, electrician to fix outdoor lights when needed, western pest services-once a month, etc.).
+12. Schedule any needed appointments with vendors (conEdison meter reading-posted on last bill-usually the 29th of each month, electrician to fix outdoor lights when needed, western pest services-once a month, etc.).
 13. Any concerns or questions direct to Derek Lynton.
 
 ## Monthly: (SOME ARE REPEATED ABOVE)
@@ -71,7 +71,7 @@
 ## When Asked or As Needed:
 1. Make key cards.
 2. Order kitchen and janitorial supplies.
-3. Work through venders to accomplish maintenance needs.
+3. Work through vendors to accomplish maintenance needs.
 4. Order Ink cartridges for copier and postage machine.
 
 ## Others:
