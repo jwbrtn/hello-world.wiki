@@ -8,7 +8,7 @@ The responsibilities of the church treasurer are as follows:
 
 2. _**Receipting**_. All funds received should be receipted as soon as possible. The offering envelopes are opened and checked to see that each amount received tallies with what is written on the envelope. All the receipts are then posted in the church ledger by hand or computer. The keeping of these records is vital not only for the auditor who will be checking them each year, but for the members as well, who will need a list of their contributions for tax purposes.
 
-3. _**Banking**_. It is the responsibility of the office manager to deposit church monies in a local bank. Of course, this must be in a separate account from that of the church treasurer’s personal account. This account is under the Church of the Advent Hope, according the requirements of national and local law.
+3. _**Banking**_. It is the responsibility of the [[office manager]] to deposit church monies in a local bank. Of course, this must be in a separate account from that of the church treasurer’s personal account. This account is under the Church of the Advent Hope, according the requirements of national and local law.
 
 4. _**Records**_. The treasurer needs to forward a copy of the church ledger pages to the conference each month. This list of the month’s receipts should be accompanied by a check covering the amount of tithe given and the offerings received that were designated for the conference, union, or General Conference projects.
 
@@ -20,4 +20,4 @@ The responsibilities of the church treasurer are as follows:
 
 8. _**Funds collected for special projects**_. Funds for events such as the holiday benefit concert should be counted and remitted to the appropriate recipients.
 
-9. _**Budgeting**_:  The treasurer is responsible for the operations budget.  The budgeting process begins in late July. A first draft of the budget is presented to the Board in September. The final budget is presented to the Church in the business meeting in October/ November. 
+9. _**Budgeting**_:  The treasurer is responsible for the operations budget.  The budgeting process begins in late July. A first draft of the budget is presented to the Board in September. The final budget is presented to the Church in the business meeting in October/November. 
